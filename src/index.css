@@ -1,0 +1,161 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root,
+[data-viko-theme="obsidian"] {
+  --viko-bg: #090713;
+  --viko-surface: #120e24;
+  --viko-surface-elevated: #191332;
+  --viko-surface-hover: #211941;
+  --viko-border: rgba(167, 139, 250, 0.16);
+  --viko-border-strong: rgba(167, 139, 250, 0.3);
+  --viko-text: #f5f3ff;
+  --viko-text-muted: #a79ec7;
+  --viko-accent: #8b5cf6;
+  --viko-accent-hover: #7c3aed;
+  --viko-accent-soft: rgba(139, 92, 246, 0.16);
+  --viko-accent-text: #ddd6fe;
+  --viko-bubble-own: #6d28d9;
+  --viko-bubble-own-text: #ffffff;
+  --viko-bubble-peer: #191332;
+  --viko-bubble-peer-text: #f5f3ff;
+}
+
+[data-viko-theme="nebula"] {
+  --viko-bg: #0f081c;
+  --viko-surface: #180f2c;
+  --viko-surface-elevated: #22163d;
+  --viko-surface-hover: #2c1c4e;
+  --viko-border: rgba(192, 132, 252, 0.18);
+  --viko-border-strong: rgba(192, 132, 252, 0.35);
+  --viko-text: #faf5ff;
+  --viko-text-muted: #b8a8d9;
+  --viko-accent: #a855f7;
+  --viko-accent-hover: #9333ea;
+  --viko-accent-soft: rgba(168, 85, 247, 0.18);
+  --viko-accent-text: #e9d5ff;
+  --viko-bubble-own: #7e22ce;
+  --viko-bubble-own-text: #ffffff;
+  --viko-bubble-peer: #22163d;
+  --viko-bubble-peer-text: #faf5ff;
+}
+
+[data-viko-theme="eclipse"] {
+  --viko-bg: #050714;
+  --viko-surface: #0b1026;
+  --viko-surface-elevated: #121938;
+  --viko-surface-hover: #19224a;
+  --viko-border: rgba(129, 140, 248, 0.18);
+  --viko-border-strong: rgba(167, 139, 250, 0.38);
+  --viko-text: #eef2ff;
+  --viko-text-muted: #98a3c7;
+  --viko-accent: #7c3aed;
+  --viko-accent-hover: #6d28d9;
+  --viko-accent-soft: rgba(124, 58, 237, 0.2);
+  --viko-accent-text: #c4b5fd;
+  --viko-bubble-own: #5b21b6;
+  --viko-bubble-own-text: #ffffff;
+  --viko-bubble-peer: #121938;
+  --viko-bubble-peer-text: #eef2ff;
+}
+
+[data-viko-theme="lunar"] {
+  --viko-bg: #f6f4fb;
+  --viko-surface: #ffffff;
+  --viko-surface-elevated: #efebf8;
+  --viko-surface-hover: #e7e0f5;
+  --viko-border: rgba(109, 40, 217, 0.14);
+  --viko-border-strong: rgba(109, 40, 217, 0.28);
+  --viko-text: #18102b;
+  --viko-text-muted: #5b4f78;
+  --viko-accent: #6d28d9;
+  --viko-accent-hover: #5b21b6;
+  --viko-accent-soft: rgba(109, 40, 217, 0.1);
+  --viko-accent-text: #5b21b6;
+  --viko-bubble-own: #6d28d9;
+  --viko-bubble-own-text: #ffffff;
+  --viko-bubble-peer: #ffffff;
+  --viko-bubble-peer-text: #18102b;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+  background-color: var(--viko-bg);
+  color: var(--viko-text);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: 'Plus Jakarta Sans', 'Manrope', system-ui, sans-serif;
+}
+
+.font-mono-nums {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.viko-starfield {
+  background-image:
+    radial-gradient(1px 1px at 14% 22%, rgba(221, 214, 254, 0.45), transparent),
+    radial-gradient(1.2px 1.2px at 48% 12%, rgba(196, 181, 253, 0.4), transparent),
+    radial-gradient(1px 1px at 78% 36%, rgba(233, 213, 255, 0.35), transparent),
+    radial-gradient(1.5px 1.5px at 26% 74%, rgba(167, 139, 250, 0.35), transparent),
+    radial-gradient(1px 1px at 88% 82%, rgba(221, 214, 254, 0.4), transparent),
+    radial-gradient(1px 1px at 62% 58%, rgba(196, 181, 253, 0.28), transparent);
+}
+
+[data-viko-theme="lunar"] .viko-starfield {
+  background-image:
+    radial-gradient(1.5px 1.5px at 18% 24%, rgba(109, 40, 217, 0.14), transparent),
+    radial-gradient(1.5px 1.5px at 76% 32%, rgba(124, 58, 237, 0.12), transparent),
+    radial-gradient(1.5px 1.5px at 38% 72%, rgba(109, 40, 217, 0.1), transparent);
+}
+
+.viko-frame-nebula {
+  box-shadow: 0 0 0 2px #a855f7, 0 0 14px rgba(168, 85, 247, 0.45);
+}
+
+.viko-frame-stardust {
+  box-shadow: 0 0 0 2px #c4b5fd, 0 0 14px rgba(196, 181, 253, 0.4);
+}
+
+.viko-frame-eclipse {
+  box-shadow: 0 0 0 2px #f59e0b, 0 0 14px rgba(245, 158, 11, 0.38);
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.26);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 246, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

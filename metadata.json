@@ -1,0 +1,6 @@
+{
+  "name": "Вико — Космический мессенджер",
+  "description": "Быстрый мессенджер в фиолетовом космическом стиле без привязки телефона: вход по почте с кодом, поиск по @username, настройки тем и приватности, Вико Премиум.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
